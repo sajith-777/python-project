@@ -1,0 +1,5 @@
+t=(1,3,5,7)
+print(t)
+l=list(t)
+l.append(5)
+print(tuple(l))

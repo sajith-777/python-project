@@ -1,0 +1,9 @@
+s="Apple fruit"
+print("App" in s)
+print (s.count("p"))
+print(s.upper())
+print(s.lower())
+print(s.title())
+print(s.swapcase())
+print(s.strip())
+print(s.replace("fruit","veggied"))
